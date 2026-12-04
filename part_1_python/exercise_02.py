@@ -11,3 +11,4 @@ elif(n>=0):
     print("yếu")
 else:
     print("không hợp lệ")
+return
